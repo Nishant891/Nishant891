@@ -1,8 +1,8 @@
 # hi there 👋 i am nishant
 
-- **i build and maintain large-scale systems and the tools that keep them healthy.**
+- **i build reliable systems, solve problems, tinker around and write about what i learn.**
 
-- 🌱 i’m currently learning **go**
+- my work primarily spans across distributed systems, linux, cloud infrastructure and applied ai. i work on what interests me at other times. be it research, reading books or playing sports.
 
 - visit my [portfolio](https://dematrix.vercel.app)
 

@@ -6,16 +6,16 @@ currently working on infrastructure, automation and ai-powered systems. outside 
 
 ## experience
 
-Nutanix → deckit.ai → Cohesity(present)
+nutanix → deckit.ai → cohesity(present)
 
 ## projects
 
-- [hyprglass](https://github.com/Nishant891) — A complete Arch Linux desktop setup with 12 integrated tools.
-- [jwt-authx](https://www.npmjs.com/package/jwt-authx) — Published npm package.
-- [web-assembly-games](https://github.com/Nishant891) — C++ games compiled to WebAssembly.
+- [hyprglass](https://github.com/Nishant891) — a complete arch linux desktop setup with 12 integrated tools.
+- [jwt-authx](https://www.npmjs.com/package/jwt-authx) — npm package.
+- [web-assembly-games](https://github.com/Nishant891) — cpp games compiled to webassembly.
 
 ## find me
 
-[LinkedIn](https://linkedin.com/in/nishant-sharma-codes) · [portfolio](https://dematrix.vercel.app) · [Medium](https://medium.com/@nishant19072003) · [YouTube](https://www.youtube.com/@dematrix)
+[linkedin](https://linkedin.com/in/nishant-sharma-codes) · [portfolio](https://dematrix.vercel.app) · [medium](https://medium.com/@nishant19072003) · [youtube](https://www.youtube.com/@dematrix)
 
 
